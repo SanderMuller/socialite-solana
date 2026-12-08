@@ -2,7 +2,6 @@ laravel: '@testbench'
 
 providers:
   - Laravel\Boost\BoostServiceProvider
-  - SanderMuller\PackageBoost\PackageBoostServiceProvider
   - Workbench\App\Providers\WorkbenchServiceProvider
 
 env:
