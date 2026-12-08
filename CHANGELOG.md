@@ -24,7 +24,6 @@ A small patch addressing a correctness issue for long-lived runtimes plus a docs
 
 ```bash
 composer update sandermuller/socialite-solana
-
 ```
 No code changes required. Consumers running Octane/Swoole with custom `LoggerInterface` bindings will start seeing correct per-request logger resolution automatically.
 
