@@ -1,85 +1,87 @@
 {
-  "name": "sandermuller/socialite-solana",
-  "description": "A Laravel Socialite provider for Solana wallet sign-in (Sign-In With Solana).",
-  "license": "MIT",
-  "keywords": ["laravel", "socialite", "solana", "wallet", "siws", "auth"],
-  "authors": [
-    {
-      "name": "Sander Muller",
-      "email": "github@scode.nl"
-    }
-  ],
-  "require": {
-    "php": "^8.4",
-    "ext-sodium": "*",
-    "laravel/socialite": "^5.0",
-    "psr/log": "^3.0",
-    "sandermuller/solana-pubkey": "^0.1.1",
-    "socialiteproviders/manager": "^4.9.2",
-    "illuminate/contracts": "^11.0|^12.0|^13.0",
-    "illuminate/support": "^11.0|^12.0|^13.0"
-  },
-  "require-dev": {
-    "laravel/pint": "^1.29",
-    "mrpunyapal/rector-pest": "^0.2.7",
-    "nikic/php-parser": "^5.4",
-    "orchestra/testbench": "^11.0",
-    "pestphp/pest": "^3.0||^4.4",
-    "phpstan/extension-installer": "^1.4",
-    "phpstan/phpstan-strict-rules": "^2.0",
-    "rector/rector": "^2.9",
-    "sandermuller/package-boost": "^0.15.0",
-    "spaze/phpstan-disallowed-calls": "^4.10",
-    "symplify/phpstan-extensions": "^12.0",
-    "tomasvotruba/cognitive-complexity": "^1.0",
-    "tomasvotruba/type-coverage": "^2.5",
-    "stolt/lean-package-validator": "^5.7.1",
-    "larastan/larastan": "^3",
-    "laravel/boost": "^2.4",
-    "driftingly/rector-laravel": "^2.3",
-    "laravel/pao": "^1.0",
-    "phpstan/phpstan-deprecation-rules": "^2",
-    "phpstan/phpstan-phpunit": "^2",
-    "nunomaduro/collision": "^8.9",
-    "pestphp/pest-plugin-arch": "^4.0",
-    "pestphp/pest-plugin-laravel": "^4.1"
-  },
-  "autoload": {
-    "psr-4": {
-      "SanderMuller\\SocialiteSolana\\": "src/"
-    }
-  },
-  "autoload-dev": {
-    "psr-4": {
-      "SanderMuller\\SocialiteSolana\\Tests\\": "tests/",
-      "Workbench\\App\\": "workbench/app/"
+    "name": "sandermuller/socialite-solana",
+    "description": "A Laravel Socialite provider for Solana wallet sign-in (Sign-In With Solana).",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "socialite",
+        "solana",
+        "wallet",
+        "siws",
+        "auth"
+    ],
+    "authors": [
+        {
+            "name": "Sander Muller",
+            "email": "github@scode.nl"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "ext-sodium": "*",
+        "laravel/socialite": "^5.0",
+        "psr/log": "^3.0",
+        "sandermuller/solana-pubkey": "^0.1.1",
+        "socialiteproviders/manager": "^4.9.2",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
     },
-    "files": [
-      "tests/Helpers.php"
-    ]
-  },
-  "scripts": {
-    "phpstan": "vendor/bin/phpstan analyse --memory-limit=2G",
-    "phpstan-simplified": "vendor/bin/phpstan analyse --memory-limit=2G --error-format symplify",
-    "phpstan-clear-cache": "vendor/bin/phpstan clear-result-cache",
-    "format": "vendor/bin/pint",
-    "rector": "vendor/bin/rector process",
-    "test": "vendor/bin/pest",
-    "test-coverage": "vendor/bin/pest --coverage",
-    "sync-ai": "vendor/bin/boost sync",
-    "qa": [
-      "@rector",
-      "@format",
-      "@phpstan-simplified"
-    ]
-  },
-  "minimum-stability": "stable",
-  "prefer-stable": true,
-  "config": {
-    "allow-plugins": {
-      "pestphp/pest-plugin": true,
-      "phpstan/extension-installer": true
+    "require-dev": {
+        "driftingly/rector-laravel": "^2.3",
+        "larastan/larastan": "^3",
+        "laravel/boost": "^2.4",
+        "laravel/pao": "^1.0",
+        "laravel/pint": "^1.29",
+        "mrpunyapal/rector-pest": "^0.2.7",
+        "nikic/php-parser": "^5.4",
+        "nunomaduro/collision": "^8.9",
+        "orchestra/testbench": "^11.0",
+        "pestphp/pest": "^3.0||^4.4",
+        "pestphp/pest-plugin-arch": "^4.0",
+        "pestphp/pest-plugin-laravel": "^4.1",
+        "phpstan/phpstan-phpunit": "^2",
+        "rector/rector": "^2.9",
+        "sandermuller/package-boost": "^0.15.0",
+        "sandermuller/phpstan-preset": "^2.4",
+        "stolt/lean-package-validator": "^5.7.1",
+        "symplify/phpstan-extensions": "^12.0"
     },
-    "sort-packages": true
-  }
+    "autoload": {
+        "psr-4": {
+            "SanderMuller\\SocialiteSolana\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SanderMuller\\SocialiteSolana\\Tests\\": "tests/",
+            "Workbench\\App\\": "workbench/app/"
+        },
+        "files": [
+            "tests/Helpers.php"
+        ]
+    },
+    "scripts": {
+        "phpstan": "vendor/bin/phpstan analyse --memory-limit=2G",
+        "phpstan-simplified": "vendor/bin/phpstan analyse --memory-limit=2G --error-format symplify",
+        "phpstan-clear-cache": "vendor/bin/phpstan clear-result-cache",
+        "format": "vendor/bin/pint",
+        "rector": "vendor/bin/rector process",
+        "test": "vendor/bin/pest",
+        "test-coverage": "vendor/bin/pest --coverage",
+        "sync-ai": "vendor/bin/boost sync",
+        "qa": [
+            "@rector",
+            "@format",
+            "@phpstan-simplified"
+        ]
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "phpstan/extension-installer": true
+        },
+        "sort-packages": true
+    }
 }
