@@ -41,7 +41,7 @@
         "pestphp/pest-plugin-laravel": "^4.1||^5.0",
         "phpstan/phpstan-phpunit": "^2",
         "rector/rector": "^2.9",
-        "sandermuller/package-boost": "^0.15.0",
+        "sandermuller/package-boost": "^1.1.0",
         "sandermuller/phpstan-preset": "^2.4.7",
         "stolt/lean-package-validator": "^5.7.1||^6.0",
         "symplify/phpstan-extensions": "^12.0"
